@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-POP UNIVERSE | Global Phenomenon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;300;400;600;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        kpop: {
+                            blue: '#0066ff',
+                            cyan: '#00d4ff',
+                            indigo: '#4f46e5',
+                        }
+                    },
+                    animation: {
+                        'slow-spin': 'spin 15s linear infinite',
+                        'float': 'float 8s ease-in-out infinite',
+                        'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0) scale(1)' },
+                            '50%': { transform: 'translateY(-30px) scale(1.05)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Outfit', sans-serif; }
+        /* Thicker Glass Effect */
+        .glass { 
+            background: rgba(255, 255, 255, 0.6); 
+            backdrop-filter: blur(30px) saturate(180%); 
+            -webkit-backdrop-filter: blur(30px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.4); 
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        }
+        .text-gradient { 
+            background: linear-gradient(135deg, #0066ff, #4f46e5); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+        }
+        .bg-mesh {
+            background-color: #f8fafc;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(236, 72, 153, 0.15) 0px, transparent 50%),
+                radial-gradient(at 0% 100%, rgba(34, 197, 94, 0.1) 0px, transparent 50%);
+        }
+    </style>
+</head>
+<body class="bg-mesh text-slate-900 selection:bg-blue-500/30 overflow-x-hidden min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 border-b border-white/40 glass">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg" alt="South Korea Flag" class="w-8 h-auto shadow-sm rounded-[2px]">
+                <div class="text-xl font-black tracking-tighter text-gradient">K-POP UNIVERSE</div>
+            </div>
+            <div class="hidden md:flex space-x-10 text-xs font-bold uppercase tracking-[0.2em] text-slate-500">
+                <a href="#about" class="hover:text-blue-600 transition-colors">About</a>
+                <a href="#artists" class="hover:text-blue-600 transition-colors">Artists</a>
+                <a href="#impact" class="hover:text-blue-600 transition-colors">Impact</a>
+            </div>
+            <button class="text-xs font-bold px-6 py-2.5 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition-all shadow-lg shadow-blue-600/20">CONNECT</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-[90vh] flex items-center justify-center pt-20 px-6 overflow-hidden">
+        <!-- Floating decorative objects for better glass visibility -->
+        <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-blue-400/30 rounded-full blur-3xl animate-float"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-400/20 rounded-full blur-3xl animate-pulse-slow"></div>
+
+        <div class="relative z-10 text-center max-w-4xl">
+            <span class="inline-block py-1.5 px-4 bg-white/50 border border-white/80 rounded-full text-[10px] font-extrabold tracking-[0.3em] text-blue-600 mb-8 uppercase glass">Exploring the Future</span>
+            <h1 class="text-6xl md:text-9xl font-black tracking-tighter mb-8 leading-[0.9] text-slate-900">
+                K-POP<br><span class="text-gradient">WAVE</span>
+            </h1>
+            <p class="text-slate-600 text-lg md:text-xl max-w-2xl mx-auto mb-10 font-medium leading-relaxed">
+                Experience the world of K-POP through a lens of modern design and thick glass aesthetics.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                <a href="#about" class="bg-slate-900 text-white px-10 py-4 rounded-full font-bold text-sm hover:bg-slate-800 transition-all shadow-xl">EXPLORE NOW</a>
+                <a href="#" class="glass px-10 py-4 rounded-full font-bold text-sm text-slate-800 hover:bg-white/80 transition-all">LEARN MORE</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 px-6 relative z-10">
+        <div class="max-w-5xl mx-auto">
+            <div class="glass p-12 md:p-20 rounded-[3rem] relative overflow-hidden border-white/60">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-black mb-8 leading-tight">ORIGIN & <span class="text-blue-600">IMPACT</span></h2>
+                        <p class="text-slate-600 text-lg leading-relaxed mb-6">
+                            Originating from South Korea, K-POP has evolved into a global language of creativity. It combines cutting-edge production with cultural depth.
+                        </p>
+                        <div class="flex items-center gap-4 mt-8 p-4 bg-white/40 rounded-2xl border border-white/60">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg" alt="South Korea Flag" class="w-12 h-auto rounded-sm">
+                            <div>
+                                <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Born In</p>
+                                <p class="font-bold text-slate-800">Republic of Korea</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gradient-to-br from-blue-500 to-indigo-600 rounded-3xl aspect-square flex items-center justify-center text-white p-10 text-center shadow-2xl">
+                        <p class="text-2xl font-bold leading-tight">"A cultural bridge connecting millions across continents."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artists Section -->
+    <section id="artists" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl font-black mb-4">THE ICONS</h2>
+                <p class="text-slate-400 tracking-[0.5em] uppercase text-[10px] font-black">Pioneering the sound</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- BTS -->
+                <div class="group glass p-10 rounded-[2.5rem] transition-all hover:-translate-y-3 hover:bg-white/80 border-white/80">
+                    <div class="w-16 h-16 bg-blue-600/10 rounded-2xl flex items-center justify-center mb-8">
+                        <span class="text-2xl font-bold text-blue-600">01</span>
+                    </div>
+                    <h3 class="text-3xl font-black mb-4">BTS</h3>
+                    <p class="text-slate-600 font-medium leading-relaxed">The global pioneers who brought K-POP to the forefront of the music world.</p>
+                </div>
+
+                <!-- BLACKPINK -->
+                <div class="group glass p-10 rounded-[2.5rem] transition-all hover:-translate-y-3 hover:bg-white/80 border-white/80">
+                    <div class="w-16 h-16 bg-indigo-600/10 rounded-2xl flex items-center justify-center mb-8">
+                        <span class="text-2xl font-bold text-indigo-600">02</span>
+                    </div>
+                    <h3 class="text-3xl font-black mb-4">BLACKPINK</h3>
+                    <p class="text-slate-600 font-medium leading-relaxed">The queens of pop, blending powerful music with unparalleled style.</p>
+                </div>
+
+                <!-- NewJeans -->
+                <div class="group glass p-10 rounded-[2.5rem] transition-all hover:-translate-y-3 hover:bg-white/80 border-white/80">
+                    <div class="w-16 h-16 bg-pink-600/10 rounded-2xl flex items-center justify-center mb-8">
+                        <span class="text-2xl font-bold text-pink-600">03</span>
+                    </div>
+                    <h3 class="text-3xl font-black mb-4">NEWJEANS</h3>
+                    <p class="text-slate-600 font-medium leading-relaxed">Redefining the new generation with a fresh and iconic aesthetic.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto glass rounded-[4rem] p-16 md:p-24 relative overflow-hidden border-white/80">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-16 text-center">
+                <div>
+                    <div class="text-7xl font-black mb-4 text-gradient">100B+</div>
+                    <p class="text-slate-400 uppercase tracking-widest text-xs font-bold">Total Streams</p>
+                </div>
+                <div>
+                    <div class="text-7xl font-black mb-4 text-slate-800">#1</div>
+                    <p class="text-slate-400 uppercase tracking-widest text-xs font-bold">World Charts</p>
+                </div>
+                <div>
+                    <div class="text-7xl font-black mb-4 text-gradient">190+</div>
+                    <p class="text-slate-400 uppercase tracking-widest text-xs font-bold">Countries reached</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 px-6 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto flex flex-col md:row justify-between items-center gap-10 text-center">
+            <div class="flex items-center gap-2">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg" alt="Flag" class="w-6 h-auto">
+                <div class="text-xl font-black tracking-tighter">K-POP UNIVERSE</div>
+            </div>
+            <div class="text-slate-400 text-[10px] tracking-[0.3em] font-bold uppercase">© 2024 Design for the fans</div>
+            <div class="flex space-x-6">
+                <a href="#" class="w-12 h-12 rounded-2xl glass flex items-center justify-center hover:bg-white transition-all shadow-sm">
+                    <span class="text-blue-600 font-bold">X</span>
+                </a>
+                <a href="#" class="w-12 h-12 rounded-2xl glass flex items-center justify-center hover:bg-white transition-all shadow-sm">
+                    <span class="text-blue-600 font-bold">IG</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
